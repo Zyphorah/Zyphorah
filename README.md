@@ -6,16 +6,16 @@
 
 <h1>Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Raphael Arseneault</h1>
 
-<h3>Systems Engineer | High-Performance C++ | Compiler Design</h3>
+<h3>Systems Programming | C++ | Compiler Development</h3>
 
 <p>
-  Specializing in <b>Data-Oriented Design (DOD)</b> and <b>ECS architectures</b> for low-level systems.<br>
-  Architect of <b>Prysma</b>, a high-performance compiler ecosystem leveraging LLVM.<br>
-  Dedicated to building robust, cache-efficient software and advancing compiler technology.
+  I study computer science at the Université du Québec à Rimouski (UQAR).<br>
+  I contribute to <a href="https://github.com/prysma-llvm/prysma"><b>Prysma</b></a>, a collaborative systems programming language and LLVM-based compiler.<br>
+  <a href="https://prysma-llvm.github.io/prysma/">Prysma documentation</a> · <a href="https://medium.com/@zyphorah.zen/prysma-anatomy-of-an-llvm-compiler-built-from-scratch-in-8-weeks-796c560c133e">Compiler architecture write-up</a>
 </p>
 
 <p>
-  <b>Expertise:</b> LLVM Infrastructure • Memory Optimization • C++ Systems Programming • Static Analysis
+  <b>Current focus:</b> C++ • Compiler frontends • LLVM IR • Performance and memory debugging
 </p>
 
 <br>
@@ -26,15 +26,15 @@
 
 </div>
 
-# Software Engineer | Systems & Architecture
+# Systems & Architecture
 
-> Software Engineer specializing in systems programming, compiler infrastructure, and high-performance backend architectures. My technical scope ranges from low-level hardware abstraction (emulators, virtual machines) to real-time 3D rendering engines and robust system design. 
+> I work mainly in C++ on compiler frontends, AST representation, and LLVM IR generation. I also build small projects to explore how systems work, such as implementing 3D projection from scratch in [VectorSnake3D](https://github.com/Zyphorah/VectorSnake3D).
 
 <br>
 
 ## Technical Stack
 
-Language-agnostic approach driven by strict project constraints (performance, memory safety, concurrency). 
+I use C++ and LLVM for compiler work, and Python for code generation and test tooling. The other groups below reflect tools I have used in application and web projects.
 
 <br>
 
@@ -60,8 +60,9 @@ Language-agnostic approach driven by strict project constraints (performance, me
       <code>TypeScript</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML5</code> &nbsp; <code>CSS3</code>
     </td>
     <td width="50%" valign="top">
-      <br><b>[ 0x04 ] ANALYTICS</b><br><br>
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=zyphorah&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=00599C" width="100%">
+      <br><b>[ 0x04 ] COMPILER TOOLING</b><br><br>
+      <code>LLVM IR</code> &nbsp; <code>Clang</code> &nbsp; <code>CMake</code><br><br>
+      <code>LLDB</code> &nbsp; <code>GDB</code> &nbsp; <code>ASan</code> &nbsp; <code>UBSan</code>
     </td>
   </tr>
 </table>
@@ -70,11 +71,11 @@ Language-agnostic approach driven by strict project constraints (performance, me
 
 ## Engineering Skills
 
-- **System Architecture & Design:** Deep understanding of Gang of Four Design Patterns (Visitor, Composite, Facade), modular decoupling, and metaprogramming.
-- **Low-Level Engineering:** Memory management (Arena allocators), compiler design (AST generation, LLVM IR), and emulation.
-- **Cybersecurity & Robustness:** Memory safety enforcement, vulnerability remediation, and static analysis.
-- **Graphics & Rendering:** Hardware-accelerated graphics pipelines and engine development.
-- **Full-Stack Integration:** Scalable backend systems and responsive web interfaces.
+- **Compiler Frontends:** Tokenization, recursive-descent parsing, AST construction, and visitor-based LLVM IR generation.
+- **Performance & Memory:** Table-driven lexer optimizations, contiguous AST storage, arena allocation, and benchmarking.
+- **Testing & Debugging:** C++ unit tests, Prysma integration tests, LLDB, and AddressSanitizer/UndefinedBehaviorSanitizer.
+- **Graphics & Rendering:** 3D transforms and projection implemented in C++ with SFML.
+- **Development Tooling:** Docker environments for Linux and Windows, GitHub Actions, and VS Code with clangd.
 
 <br>
 
