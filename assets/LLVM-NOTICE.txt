@@ -1,0 +1,1 @@
+LLVM dragon artwork: Apple Inc., used under the non-exclusive license published at https://www.llvm.org/Logo.html.
