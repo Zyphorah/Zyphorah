@@ -25,7 +25,9 @@ I study computer science at UQAR. What I like most is low-level programming and 
 
 I started [Prysma](https://github.com/prysma-llvm/prysma) to get better at low-level programming by building a language and a compiler myself. I’m the lead maintainer, and I develop it with other contributors. It compiles to LLVM IR.
 
-I like experimenting with SIMD and branchless code, and looking at what actually runs on the hot path. I use compile-time tables where they help, and design patterns like Visitor to keep compiler passes easier to work on. The trade-off I care about is keeping the code easy to change without adding work to the parts that run the most.
+I like experimenting with SIMD and branchless code, and looking at what actually runs on the hot path. I use compile-time tables where they help. The trade-off I care about is keeping the code easy to change without adding work to the parts that run the most.
+
+Prysma uses LLVM’s thread pool to compile multiple source files in parallel. I generate the C++ AST nodes and visitor interfaces from YAML. Visitor keeps the compiler passes separate from the nodes, and I use C++ template specializations to define how the AST data is stored.
 
 [Fibonacci demo](https://youtu.be/0pbe04c52Qw) · [Language docs](https://prysma-llvm.github.io/prysma/) · [AST generator](https://github.com/prysma-llvm/prysma/blob/main/generation/generator_ast.py)
 
